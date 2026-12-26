@@ -42,6 +42,11 @@
       "solution": null
     },
     {
+      "name": "product.error_busi_delete_global_model_falied",
+      "description": "Delete global model failed, please try later, . : The default model status should be normal for item {id} of shop whgirld8.th , this might be system issue, please contact shopee to fix it",
+      "solution": null
+    },
+    {
       "name": "error_network",
       "description": "Inner http call failed",
       "solution": null
@@ -409,7 +414,7 @@
     ]
   },
   "perm_mtime": 1621247802,
-  "perm_operator": "sys",
+  "perm_operator": "dongdong.tan@shopee.com",
   "perm_type": 1,
   "perm_upload_file_name": "",
   "priority": 15,
@@ -446,6 +451,10 @@
   "tag": "",
   "test_url": "https://partner.test-stable.shopeemobile.com/api/v2/global_product/delete_global_model",
   "update_log_list": [
+    {
+      "date": "2026-12-23",
+      "content": "Platform bulk update (API–Documentation Mismatch), https://docs.google.com/spreadsheets/d/1jA1WC5wtbCi7XF-BntOKqfW9uIgdN4W58e1mjmqmktE/edit?gid=2098759622#gid=2098759622"
+    },
     {
       "date": "2021-05-17",
       "content": "Add CNSC introduction in API description"

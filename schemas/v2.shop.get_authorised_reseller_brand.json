@@ -37,6 +37,11 @@
   "define": "Get the authorised reseller brand list for the shop.",
   "error_list": [
     {
+      "name": "shop.error_param",
+      "description": "brand does not support this region",
+      "solution": null
+    },
+    {
       "name": "error_data",
       "description": "parse data failed",
       "solution": null
@@ -366,7 +371,7 @@
     ]
   },
   "perm_mtime": 1727356848,
-  "perm_operator": "caixia.tu@shopee.com",
+  "perm_operator": "dongdong.tan@shopee.com",
   "perm_type": 1,
   "perm_upload_file_name": "",
   "priority": 80438,
@@ -419,6 +424,10 @@
   "test_url": "https://partner.test-stable.shopeemobile.com/api/v2/shop/get_authorised_reseller_brand",
   "update_log_list": [
     {
+      "date": "2026-12-23",
+      "content": "Platform bulk update (API–Documentation Mismatch), https://docs.google.com/spreadsheets/d/1jA1WC5wtbCi7XF-BntOKqfW9uIgdN4W58e1mjmqmktE/edit?gid=2098759622#gid=2098759622"
+    },
+    {
       "date": "2024-09-26",
       "content": "New API"
     }
@@ -431,7 +440,7 @@
     "Seller In House System",
     "Product Management",
     "Order Management",
-    "Swam ERP"
+    "Migoo"
   ],
   "path": "/api/v2/shop/get_authorised_reseller_brand",
   "related_documents": {

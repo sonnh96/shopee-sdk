@@ -37,6 +37,11 @@
   "define": "Use this API to update one item_id for each call, but still can support updating multiple model_ids stock of the same item_id (If you need batch modification, please call multiple times)This API will update only \"seller_stock\".Whenever there is a promotion ongoing or upcoming, the total stock must be larger than or equal to real-time “reserved_stock” promotion stock (Please check v2.get_item_promotion API for more details). Items that are deleted will not be allowed to modify stock.",
   "error_list": [
     {
+      "name": "product.error_item_not_found",
+      "description": "Item_id is not found.",
+      "solution": null
+    },
+    {
       "name": "error_network",
       "description": "Inner http call failed",
       "solution": null
@@ -654,7 +659,7 @@
     ]
   },
   "perm_mtime": 1682591808,
-  "perm_operator": "tenghui.huang@shopee.com",
+  "perm_operator": "dongdong.tan@shopee.com",
   "perm_type": 1,
   "perm_upload_file_name": "",
   "priority": 22,
@@ -729,6 +734,10 @@
   "test_url": "https://partner.test-stable.shopeemobile.com/api/v2/product/update_stock",
   "update_log_list": [
     {
+      "date": "2026-12-23",
+      "content": "Platform bulk update (API–Documentation Mismatch), https://docs.google.com/spreadsheets/d/1jA1WC5wtbCi7XF-BntOKqfW9uIgdN4W58e1mjmqmktE/edit?gid=2098759622#gid=2098759622"
+    },
+    {
       "date": "2022-10-31",
       "content": "offline the normal_stock fields"
     },
@@ -753,7 +762,7 @@
     "ERP System",
     "Seller In House System",
     "Product Management",
-    "Swam ERP"
+    "Migoo"
   ],
   "path": "/api/v2/product/update_stock",
   "related_documents": {

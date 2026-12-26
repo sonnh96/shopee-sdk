@@ -37,6 +37,11 @@
   "define": "Delete item model.",
   "error_list": [
     {
+      "name": "product.error_model_remove_model_in_promotion",
+      "description": "The variation Blue cannot be deleted because the product has promotion",
+      "solution": null
+    },
+    {
       "name": "error_network",
       "description": "Inner http call failed",
       "solution": null
@@ -413,7 +418,7 @@
     ]
   },
   "perm_mtime": 1682591813,
-  "perm_operator": "caixia.tu@shopee.com",
+  "perm_operator": "dongdong.tan@shopee.com",
   "perm_type": 1,
   "perm_upload_file_name": "",
   "priority": 17,
@@ -440,7 +445,12 @@
   "status": 1,
   "tag": "",
   "test_url": "https://partner.test-stable.shopeemobile.com/api/v2/product/delete_model",
-  "update_log_list": [],
+  "update_log_list": [
+    {
+      "date": "2026-12-23",
+      "content": "Platform bulk update (API–Documentation Mismatch), https://docs.google.com/spreadsheets/d/1jA1WC5wtbCi7XF-BntOKqfW9uIgdN4W58e1mjmqmktE/edit?gid=2098759622#gid=2098759622"
+    }
+  ],
   "url": "https://partner.shopeemobile.com/api/v2/product/delete_model",
   "version": "",
   "error_example": [

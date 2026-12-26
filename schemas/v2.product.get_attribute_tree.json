@@ -37,6 +37,11 @@
   "define": "Get the attribute tree for categories",
   "error_list": [
     {
+      "name": "product.error_invalid_language",
+      "description": "Invalid language.",
+      "solution": null
+    },
+    {
       "name": "error_data",
       "description": "parse data failed",
       "solution": null
@@ -570,7 +575,7 @@
     ]
   },
   "perm_mtime": 1690449351,
-  "perm_operator": "caixia.tu@shopee.com",
+  "perm_operator": "dongdong.tan@shopee.com",
   "perm_type": 1,
   "perm_upload_file_name": "",
   "priority": 2,
@@ -655,6 +660,10 @@
   "test_url": "https://partner.test-stable.shopeemobile.com/api/v2/product/get_attribute_tree",
   "update_log_list": [
     {
+      "date": "2026-12-23",
+      "content": "Platform bulk update (API–Documentation Mismatch), https://docs.google.com/spreadsheets/d/1jA1WC5wtbCi7XF-BntOKqfW9uIgdN4W58e1mjmqmktE/edit?gid=2098759622#gid=2098759622"
+    },
+    {
       "date": "2025-01-13",
       "content": "Add new support_search_value field "
     },
@@ -685,7 +694,8 @@
     "Seller In House System",
     "Product Management",
     "Customized APP",
-    "Swam ERP"
+    "Swam ERP",
+    "Migoo"
   ],
   "path": "/api/v2/product/get_attribute_tree",
   "related_documents": {

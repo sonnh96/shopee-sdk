@@ -37,6 +37,11 @@
   "define": "Get the brand data of a leaf category. More detail please check: https://open.shopee.com/developer-guide/209",
   "error_list": [
     {
+      "name": "product.error_invalid_category",
+      "description": "Invalid category ID ",
+      "solution": null
+    },
+    {
       "name": "error_network",
       "description": "Inner http call failed",
       "solution": null
@@ -495,7 +500,7 @@
     ]
   },
   "perm_mtime": 1682591708,
-  "perm_operator": "caixia.tu@shopee.com",
+  "perm_operator": "dongdong.tan@shopee.com",
   "perm_type": 1,
   "perm_upload_file_name": "",
   "priority": 3,
@@ -551,6 +556,10 @@
   "test_url": "https://partner.test-stable.shopeemobile.com/api/v2/product/get_brand_list",
   "update_log_list": [
     {
+      "date": "2026-12-23",
+      "content": "Platform bulk update (API–Documentation Mismatch), https://docs.google.com/spreadsheets/d/1jA1WC5wtbCi7XF-BntOKqfW9uIgdN4W58e1mjmqmktE/edit?gid=2098759622#gid=2098759622"
+    },
+    {
       "date": "2021-10-29",
       "content": "update language description"
     },
@@ -565,10 +574,6 @@
     {
       "date": "2021-08-27",
       "content": "add language parameters"
-    },
-    {
-      "date": "2021-05-17",
-      "content": "update offset description"
     }
   ],
   "url": "https://partner.shopeemobile.com/api/v2/product/get_brand_list",
@@ -588,7 +593,8 @@
     "Seller In House System",
     "Product Management",
     "Customized APP",
-    "Swam ERP"
+    "Swam ERP",
+    "Migoo"
   ],
   "path": "/api/v2/product/get_brand_list",
   "related_documents": {
